@@ -64,7 +64,7 @@ Parts of our research activities associated with this project are published as f
 
 5. Mohammad, S. and Arashloo, S.R., “Robust One-Class Classification Using Deep Kernel Spectral Regression”, Neurocomputing, Volume 573, 2024, 127246, ISSN 0925-2312, https://doi.org/10.1016/j.neucom.2024.127246.
 
-6. Nourmohammadi, S. and Arashloo, S.R., “ℓp-Norm Constrained One-Class Classifier Combination”, 2023, 2312.15769, arXiv,https://arxiv.org/abs/2312.15769.
+6. Nourmohammadi, S. and Arashloo, S.R., “ℓp-Norm Constrained One-Class Classifier Combination”, Information Fusion, 2024, https://doi.org/10.1016/j.inffus.2024.102700.
 
 <br/><br/>
 **References**
